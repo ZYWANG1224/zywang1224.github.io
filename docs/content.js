@@ -136,6 +136,17 @@ const SITE = {
 
     /* ── 2026 ── */
     {
+      title: "OKINAWA Cinematic Vlog",
+      year: 2026,
+      type: "旅遊影片",
+      roles: "攝影／剪輯／調光",
+      categories: ["剪輯調光", "動態攝影"],
+      youtube: "https://youtu.be/QeUV0sQRp2w",
+      cover: "images/works/okinawa-cinematic-vlog.jpg",
+      awards: [],
+      note: "",
+    },
+    {
       title: "南應大服飾系畢製前導片",
       year: 2026,
       type: "概念片",
