@@ -135,7 +135,7 @@ const SITE = {
   works: [
 
     /* ── 2026 ── */
-    { title: "《冥界就業指南》", year: 2026, roles: "編劇", note: "2026 野草計畫入圍提案" },
+    { title: "《冥界就業指南》", year: 2026, roles: "編劇", awards: ["2026 野草計畫 入圍提案"], note: "2026 野草計畫入圍提案" },
     {
       title: "OKINAWA Cinematic Vlog",
       year: 2026,
