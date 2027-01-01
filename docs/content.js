@@ -121,6 +121,17 @@ const SITE = {
 
     /* ── 2026 ── */
     {
+      title: "南應大服飾系畢製前導片",
+      year: 2026,
+      type: "概念片",
+      roles: "剪輯／調光／音效",
+      categories: ["剪輯調光"],
+      youtube: "https://youtu.be/xpRZUtAz2Gg",
+      cover: "images/works/nanying-fashion-teaser.jpg",
+      awards: [],
+      note: "畢業展前導片",
+    },
+    {
       title: "喜邁高",
       year: 2026,
       type: "形象廣告",
