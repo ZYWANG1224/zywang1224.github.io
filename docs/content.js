@@ -642,6 +642,8 @@ const SITE = {
     "images/photos/bts-16.jpg",
     "images/photos/bts-17.jpg",
     "images/photos/bts-18.jpg",
+    "images/photos/wild-grass-group.jpg",
+    "images/photos/wild-grass-award.jpg",
   ],
 
   /* ───────────── 獎項區的照片 ───────────── */
@@ -652,5 +654,7 @@ const SITE = {
     "images/awards/award-04.jpg",
     "images/awards/award-05.jpg",
     "images/awards/award-06.jpg",
+    "images/photos/wild-grass-group.jpg",
+    "images/photos/wild-grass-award.jpg",
   ],
 };
